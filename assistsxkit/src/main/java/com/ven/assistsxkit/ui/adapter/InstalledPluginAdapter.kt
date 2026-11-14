@@ -25,6 +25,11 @@ class InstalledPluginAdapter(
 
     private var updates: Map<String, String> = emptyMap()
     var onUpdateClick: (Plugin) -> Unit = {}
+    var onVersionClick: ((Plugin) -> Unit)? = null
+        set(value) {
+            field = value
+            notifyDataSetChanged()
+        }
 
     fun setUpdates(value: Map<String, String>) {
         updates = value
@@ -87,6 +92,11 @@ class InstalledPluginAdapter(
                 // 设置基本信息
                 txtName.text = plugin.name
                 txtVersion.text = plugin.versionName.ifEmpty { plugin.version }
+                txtVersion.setOnClickListener(if (onVersionClick == null) null else android.view.View.OnClickListener {
+                    val position = bindingAdapterPosition
+                    if (position != RecyclerView.NO_POSITION) onVersionClick?.invoke(getItem(position))
+                })
+                txtVersion.contentDescription = if (onVersionClick == null) null else "${plugin.name}，当前版本 ${txtVersion.text}，检查更新"
                 val newVersion = updates[plugin.packageName]
                 txtNewVersion.isVisible = newVersion != null
                 btnUpdate.isVisible = newVersion != null

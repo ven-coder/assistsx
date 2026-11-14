@@ -101,7 +101,7 @@ class FloatingActionBar(context: Context) : FrameLayout(context) {
         isOnLeftEdge = true
         post {
             val rect = visibleRect()
-            translationX = 0f
+            translationX = -fabSize / 2f
             translationY = (rect.bottom - fabSize - dp(100)).toFloat()
         }
     }
@@ -184,8 +184,9 @@ class FloatingActionBar(context: Context) : FrameLayout(context) {
                 }
                 if (isDragging) {
                     val (minY, maxY) = yBounds()
-                    translationX = (downTransX + event.rawX - downRawX)
-                        .coerceIn(0f, (screenWidth - width).toFloat())
+                    val minX = if (isExpanded) 0f else -fabSize / 2f
+                    val maxX = if (isExpanded) (screenWidth - width).toFloat() else screenWidth - fabSize / 2f
+                    translationX = (downTransX + event.rawX - downRawX).coerceIn(minX, maxX.coerceAtLeast(minX))
                     translationY = (downTransY + event.rawY - downRawY).coerceIn(minY, maxY)
                 }
                 return true
@@ -236,9 +237,9 @@ class FloatingActionBar(context: Context) : FrameLayout(context) {
 
         val viewWidth = if (isExpanded) expandedBar.width else fabSize
         val targetX = if (isOnLeftEdge) {
-            0f
+            if (isExpanded) 0f else -fabSize / 2f
         } else {
-            (screenWidth - viewWidth).toFloat()
+            if (isExpanded) (screenWidth - viewWidth).toFloat() else screenWidth - fabSize / 2f
         }
 
         val (minY, maxY) = yBounds()
