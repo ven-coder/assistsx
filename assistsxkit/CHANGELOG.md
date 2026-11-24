@@ -2,7 +2,7 @@
 
 > 该 CHANGELOG 仅追踪 `io.github.ven-coder:assistsxkit` 库的变更，与 AssistsX-Open App 的版本号无关。
 >
-> **版本号必须跟随 `assistsxkitVersion`**：本文件「当前最新已发布版本」与最新版本标题，必须与根目录 `build.gradle` 中的 `assistsxkitVersion` 完全一致。
+> **版本号必须跟随 `assistsxkitVersion`**：正式发布后，本文件「当前最新已发布版本」与最新版本标题必须与根目录 `build.gradle` 中的 `assistsxkitVersion` 一致；准备发布期间可暂时不同。
 > 发布 assistsxkit 时，以下三处必须在同一次提交中一起改，禁止只改其中一处：
 >
 > 1. 根目录 `build.gradle` → `assistsxkitVersion`
@@ -11,7 +11,11 @@
 
 ## 待发布
 
-> 当前最新已发布版本：**0.0.8**。以下为下一版本计划。
+> 当前最新已发布版本：**0.0.9**。
+
+---
+
+## 0.0.9（2026-11-24）· 已发布
 
 - **新增**：插件安装及运行成功后，支持向宿主应用发送生命周期通知。
 
