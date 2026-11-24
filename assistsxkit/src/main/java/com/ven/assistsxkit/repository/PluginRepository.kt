@@ -14,6 +14,10 @@ import kotlinx.coroutines.flow.map
  * Plugin 数据仓库，负责插件数据的 CRUD。
  */
 class PluginRepository(context: Context) {
+    companion object {
+        /** 宿主在插件成功首次写入后接收通知。 */
+        @Volatile var onPluginInstalled: ((Plugin) -> Unit)? = null
+    }
 
     private val database = AppDatabase.getDatabase(context)
     private val pluginDao = database.pluginDao()
@@ -52,7 +56,10 @@ class PluginRepository(context: Context) {
      * 保存插件（插入或更新），返回含最终 localPort 的对象
      */
     suspend fun savePlugin(plugin: Plugin): Plugin {
-        return insertPlugin(plugin)
+        val existed = pluginDao.getPluginByPackageName(plugin.packageName) != null
+        val saved = insertPlugin(plugin)
+        if (!existed) runCatching { onPluginInstalled?.invoke(saved) }
+        return saved
     }
 
     /**

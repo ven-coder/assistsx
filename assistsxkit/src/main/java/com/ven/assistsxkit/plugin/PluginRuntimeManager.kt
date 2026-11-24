@@ -9,6 +9,9 @@ import java.util.UUID
 /** Owns the single active plugin session across Activity, overlay, and MCP launchers. */
 object PluginRuntimeManager {
 
+    /** 宿主在新会话进入运行状态时接收通知。 */
+    @Volatile var onPluginRunning: ((Plugin) -> Unit)? = null
+
     const val EXTRA_PLUGIN_SESSION_ID = "plugin_session_id"
 
     enum class Status { STARTING, RUNNING }
@@ -84,6 +87,7 @@ object PluginRuntimeManager {
         val current = activeSession ?: return
         if (current.id == sessionId && current.status != Status.RUNNING) {
             activeSession = current.copy(status = Status.RUNNING)
+            runCatching { onPluginRunning?.invoke(current.plugin) }
         }
     }
 
