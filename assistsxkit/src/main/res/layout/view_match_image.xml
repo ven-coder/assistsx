@@ -13,7 +13,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="查找识别当前屏幕中微信图标位置"
+            android:text="@string/open_ui_5d2bbe9d88e8"
             android:textColor="@color/_ffffff" />
 
         <ImageView
@@ -26,6 +26,6 @@
             android:id="@+id/btn_discern"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="开始识别" />
+            android:text="@string/open_ui_7ef4c2fe2397" />
     </LinearLayout>
 </FrameLayout>

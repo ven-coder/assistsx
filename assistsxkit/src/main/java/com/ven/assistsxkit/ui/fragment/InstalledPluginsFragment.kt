@@ -100,7 +100,7 @@ open class InstalledPluginsFragment : Fragment() {
                                 savePlugin(plugin)
                                 // 在主线程更新UI
                                 withContext(Dispatchers.Main) {
-                                    Toast.makeText(context, "插件安装成功", Toast.LENGTH_SHORT).show()
+                                    Toast.makeText(context, getString(R.string.open_text_7064636a0771), Toast.LENGTH_SHORT).show()
                                     // 刷新插件列表
                                     loadInstalledPlugins()
                                 }
@@ -247,17 +247,17 @@ open class InstalledPluginsFragment : Fragment() {
             val name = cursor.getString(nameIndex)
             val size = cursor.getLong(sizeIndex)
             Pair(name, size)
-        } ?: Pair("未知文件", 0L)
+        } ?: Pair(getString(R.string.open_text_416a6acccad9), 0L)
 
         // 检查文件扩展名
         if (!fileName.first.endsWith(".zip")) {
-            Toast.makeText(context, "请选择有效的插件压缩包（.zip）", Toast.LENGTH_SHORT).show()
+            Toast.makeText(context, getString(R.string.open_text_64b40d575754), Toast.LENGTH_SHORT).show()
             return
         }
 
         // 检查文件大小（限制为50MB）
         if (fileName.second > 50 * 1024 * 1024) {
-            Toast.makeText(context, "插件文件过大，请选择小于50MB的文件", Toast.LENGTH_SHORT).show()
+            Toast.makeText(context, getString(R.string.open_text_572ebb7c54e8), Toast.LENGTH_SHORT).show()
             return
         }
 
@@ -268,7 +268,7 @@ open class InstalledPluginsFragment : Fragment() {
             val dialog = runMain {
                 // 显示进度对话框
                 val progressDialog = MaterialAlertDialogBuilder(requireContext())
-                    .setTitle("正在安装插件")
+                    .setTitle(getString(R.string.open_text_ec355f674a92))
                     .setMessage("正在处理：${fileName.first}")
                     .setCancelable(false)
                     .setView(R.layout.dialog_progress)
@@ -304,7 +304,7 @@ open class InstalledPluginsFragment : Fragment() {
             }
 
             // 更新进度提示
-            updateProgressDialog(progressDialog, "正在复制文件...")
+            updateProgressDialog(progressDialog, getString(R.string.open_text_dfa2f9721da0))
 
             // 2. 复制文件到临时目录
             context?.contentResolver?.openInputStream(uri)?.use { input ->
@@ -319,7 +319,7 @@ open class InstalledPluginsFragment : Fragment() {
                 mkdirs()
             }
 
-            updateProgressDialog(progressDialog, "正在读取插件信息...")
+            updateProgressDialog(progressDialog, getString(R.string.open_text_5f5a86112f9e))
 
             // 临时解压以读取配置文件
             unzipFile(tempFile, tempUnzipDir, progressDialog, isTemp = true)
@@ -356,7 +356,7 @@ open class InstalledPluginsFragment : Fragment() {
             }
             withContext(Dispatchers.Main) {
                 progressDialog.show()
-                updateProgressDialog(progressDialog, "正在安装插件...")
+                updateProgressDialog(progressDialog, getString(R.string.open_text_48d1895e66de))
             }
 
             // 4. 创建插件专属目录
@@ -369,7 +369,7 @@ open class InstalledPluginsFragment : Fragment() {
             }
 
             // 5. 解压插件到最终目录
-            updateProgressDialog(progressDialog, "正在安装插件...")
+            updateProgressDialog(progressDialog, getString(R.string.open_text_48d1895e66de))
             unzipFile(tempFile, pluginDir, progressDialog, isTemp = false)
 
             // 6. 清理临时文件
@@ -409,7 +409,7 @@ open class InstalledPluginsFragment : Fragment() {
             // 在主线程更新UI
             withContext(Dispatchers.Main) {
                 progressDialog.dismiss()
-                Toast.makeText(context, "插件安装成功", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, getString(R.string.open_text_7064636a0771), Toast.LENGTH_SHORT).show()
                 // 刷新插件列表
                 loadInstalledPlugins()
             }
@@ -541,34 +541,34 @@ open class InstalledPluginsFragment : Fragment() {
         // 创建输入框
         val editText = TextInputEditText(requireContext()).apply {
             inputType = InputType.TYPE_TEXT_VARIATION_URI
-            hint = "输入有效的URL"
+            hint = getString(R.string.open_text_e8cb21c3bcf8)
         }
 
         inputLayout.addView(editText)
 
         // 创建对话框
         MaterialAlertDialogBuilder(requireContext())
-            .setTitle("添加在线插件")
+            .setTitle(getString(R.string.open_text_a608f89618a9))
             .setView(inputLayout)
-            .setPositiveButton("确认") { _, _ ->
+            .setPositiveButton(getString(R.string.open_text_b57df13d7256)) { _, _ ->
                 val url = editText.text.toString().trim()
                 if (url.isNotEmpty()) {
                     KeyboardUtils.hideSoftInput(requireActivity())
                     // 处理在线插件添加
                     handleOnlinePluginInstall(url)
                 } else {
-                    Toast.makeText(context, "请输入有效的URL", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, getString(R.string.open_text_723bbaf6e73c), Toast.LENGTH_SHORT).show()
                 }
             }
-            .setNegativeButton("取消", null)
+            .setNegativeButton(getString(R.string.open_text_247493da414b), null)
             .show()
     }
 
     open fun handleOnlinePluginInstall(url: String) {
         // 显示进度对话框
         val progressDialog = MaterialAlertDialogBuilder(requireContext())
-            .setTitle("正在添加在线插件")
-            .setMessage("正在获取插件信息...")
+            .setTitle(getString(R.string.open_text_da0035d10639))
+            .setMessage(getString(R.string.open_text_d7acfba6521c))
             .setCancelable(false)
             .setView(R.layout.dialog_progress)
             .create()
@@ -618,7 +618,7 @@ open class InstalledPluginsFragment : Fragment() {
                     savePlugin(plugin)
                     withContext(Dispatchers.Main) {
                         progressDialog.dismiss()
-                        Toast.makeText(context, "在线插件添加成功", Toast.LENGTH_SHORT).show()
+                        Toast.makeText(context, getString(R.string.open_text_0f8ae7bedcea), Toast.LENGTH_SHORT).show()
                         loadInstalledPlugins()
                     }
                 } catch (e: Exception) {
@@ -648,7 +648,7 @@ open class InstalledPluginsFragment : Fragment() {
 
                     withContext(Dispatchers.Main) {
                         progressDialog.dismiss()
-                        Toast.makeText(context, "配置获取失败，已使用默认配置添加在线插件", Toast.LENGTH_LONG).show()
+                        Toast.makeText(context, getString(R.string.open_text_e8d7d63b6ab8), Toast.LENGTH_LONG).show()
                         loadInstalledPlugins()
                     }
                 } catch (saveException: Exception) {
@@ -702,7 +702,7 @@ open class InstalledPluginsFragment : Fragment() {
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R && plugin.needScreenCapture && !MPManager.isEnable) {
                 val result = MPManager.request(autoAllow = true)
                 if (!result) {
-                    Toast.makeText(requireContext(), "插件需要屏幕录制权限，权限被拒绝，插件启动失败", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(requireContext(), getString(R.string.open_text_0c4c0120f190), Toast.LENGTH_SHORT).show()
                     return@launch
                 }
             }
@@ -723,11 +723,11 @@ open class InstalledPluginsFragment : Fragment() {
                             runMain { OverlayIndex.clear() }
                         }
                         PluginRuntimeManager.clear(session.id)
-                        ToastUtils.showShort("插件启动失败")
+                        ToastUtils.showShort(getString(R.string.open_text_ed2ff1514ddc))
                     }
                 }
                 is PluginRuntimeManager.Reservation.Existing ->
-                    ToastUtils.showShort("插件已在运行")
+                    ToastUtils.showShort(getString(R.string.open_text_d3716976e8ba))
                 is PluginRuntimeManager.Reservation.Busy ->
                     ToastUtils.showShort("请先退出正在运行的插件：${reservation.session.plugin.name}")
             }
@@ -901,7 +901,7 @@ open class InstalledPluginsFragment : Fragment() {
     // 显示插件详情对话框
     private fun showPluginDetailDialog(plugin: Plugin) {
         // 根据插件路径判断类型：http 开头为在线插件，否则为本地插件
-        val pluginType = if (plugin.isRemote()) "在线" else "本地"
+        val pluginType = if (plugin.isRemote()) getString(R.string.open_text_b9897f9bd8ae) else getString(R.string.open_text_5c140dcd205c)
         val message = """
             名称：${plugin.name}
             类型：$pluginType
@@ -911,7 +911,7 @@ open class InstalledPluginsFragment : Fragment() {
         """.trimIndent()
 
         MaterialAlertDialogBuilder(requireContext())
-            .setTitle("插件详情")
+            .setTitle(getString(R.string.open_text_618a56572e1f))
             .setMessage(message)
             .setNegativeButton(R.string.action_close, null)
             .setPositiveButton(R.string.action_launch) { _, _ ->
@@ -923,12 +923,12 @@ open class InstalledPluginsFragment : Fragment() {
     // 显示删除确认对话框
     private fun showDeleteConfirmDialog(plugin: Plugin) {
         MaterialAlertDialogBuilder(requireContext())
-            .setTitle("删除插件")
+            .setTitle(getString(R.string.open_text_62188f1a71ac))
             .setMessage("确定要删除插件\"${plugin.name}\"吗？")
-            .setPositiveButton("确定") { _, _ ->
+            .setPositiveButton(getString(R.string.open_text_fe7501749cdc)) { _, _ ->
                 deletePlugin(plugin)
             }
-            .setNegativeButton("取消", null)
+            .setNegativeButton(getString(R.string.open_text_247493da414b), null)
             .show()
     }
 
@@ -944,7 +944,7 @@ open class InstalledPluginsFragment : Fragment() {
                 }
 
                 withContext(Dispatchers.Main) {
-                    Toast.makeText(context, "插件已删除", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, getString(R.string.open_text_f3956cda1b76), Toast.LENGTH_SHORT).show()
                     loadInstalledPlugins()
                 }
             } catch (e: Exception) {
@@ -967,7 +967,7 @@ open class InstalledPluginsFragment : Fragment() {
                     FirstInstallHelper.markDefaultPluginInstalled()
 
                     withContext(Dispatchers.Main) {
-                        Toast.makeText(context, "欢迎使用AssistsX-Open！已为您安装默认示例插件", Toast.LENGTH_LONG).show()
+                        Toast.makeText(context, getString(R.string.open_text_76d219eb34aa), Toast.LENGTH_LONG).show()
                         // 刷新插件列表
                         loadInstalledPlugins()
                     }

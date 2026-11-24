@@ -15,7 +15,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:menu="@menu/toolbar_menu"
-        app:title="插件管理"
+        app:title="@string/open_ui_44c33a7a9f5c"
         app:titleTextColor="@color/colorPrimary" />
 
     <com.ven.assists.web.ASWebView

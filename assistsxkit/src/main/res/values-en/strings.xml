@@ -1,0 +1,14 @@
+<resources>
+    <string name="assists_description">AssistsX-Open automation</string>
+    <string name="plugin_close_confirm_message">Close the plugin?</string>
+    <string name="plugin_overwrite_confirm_title">Replace plugin</string>
+    <string name="plugin_overwrite_confirm_message">A plugin with the same package name is already installed. Replace it?</string>
+    <string name="plugin_overwrite_installed_section">Installed plugin</string>
+    <string name="plugin_overwrite_incoming_section">New plugin</string>
+    <string name="plugin_install_cancelled">Installation canceled</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_install">Install</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_close">Close</string>
+</resources>

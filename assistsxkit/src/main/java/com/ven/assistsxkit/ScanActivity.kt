@@ -79,7 +79,7 @@ class ScanActivity : AppCompatActivity() {
         // 使用自定义Toolbar替换ActionBar
         setSupportActionBar(viewBind.toolbar)
         // 设置标题
-        viewBind.toolbar.title = "扫描局域网插件"
+        viewBind.toolbar.title = getString(R.string.open_dynamic_scanactivity_0)
         // 设置返回按钮图标
         viewBind.toolbar.setNavigationIcon(androidx.appcompat.R.drawable.abc_ic_ab_back_material)
         // 设置返回按钮颜色为colorPrimary
@@ -150,13 +150,13 @@ class ScanActivity : AppCompatActivity() {
         // 获取端口号
         val portText = viewBind.etPort.text.toString()
         if (portText.isEmpty()) {
-            ToastUtils.showShort("请输入端口号")
+            ToastUtils.showShort(getString(R.string.open_dynamic_scanactivity_1))
             return
         }
 
         val port = portText.toIntOrNull()
         if (port == null || port <= 0 || port > 65535) {
-            ToastUtils.showShort("请输入有效的端口号 (1-65535)")
+            ToastUtils.showShort(getString(R.string.open_dynamic_scanactivity_2))
             return
         }
 
@@ -173,7 +173,7 @@ class ScanActivity : AppCompatActivity() {
         viewBind.progressBar.max = 100  // 修改为100以便于百分比显示
 
         // 设置toolbar标题为扫描中
-        viewBind.toolbar.title = "局域网插件扫描中..."
+        viewBind.toolbar.title = getString(R.string.open_dynamic_scanactivity_3)
 
         scanJob = CoroutineWrapper.launch {
 
@@ -251,7 +251,7 @@ class ScanActivity : AppCompatActivity() {
             }
             runMain {
                 // 扫描结束，恢复标题和隐藏进度条
-                viewBind.toolbar.title = "扫描插件"
+                viewBind.toolbar.title = getString(R.string.open_dynamic_scanactivity_4)
                 viewBind.layoutProgress.isVisible = false
             }
         }
@@ -405,7 +405,7 @@ class ScanActivity : AppCompatActivity() {
         """.trimIndent()
 
         MaterialAlertDialogBuilder(this)
-            .setTitle("插件详情")
+            .setTitle(getString(R.string.open_dynamic_scanactivity_5))
             .setMessage(message)
             .setPositiveButton(R.string.action_install) { _, _ ->
                 installScanResult(scanResult)

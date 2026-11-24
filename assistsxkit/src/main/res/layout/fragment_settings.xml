@@ -15,7 +15,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="#23252A"
-            app:title="设置"
+            app:title="@string/open_ui_7debf9cb0372"
             app:titleTextColor="@color/colorPrimary" />
 
     </com.google.android.material.appbar.AppBarLayout>
@@ -61,7 +61,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="保活设置"
+                        android:text="@string/open_ui_9dfff0d6de73"
                         android:textColor="@color/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
@@ -97,7 +97,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="电池白名单"
+                                android:text="@string/open_ui_cf25ca357ddb"
                                 android:textColor="@color/textColorPrimary"
                                 android:textSize="16sp" />
 
@@ -105,7 +105,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
-                                android:text="加入电池优化白名单，防止应用被系统杀死"
+                                android:text="@string/open_ui_b7c44554049b"
                                 android:textColor="@color/textColorSecondary"
                                 android:textSize="14sp" />
 
@@ -149,7 +149,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="自启动白名单"
+                                android:text="@string/open_ui_9216c644a2d4"
                                 android:textColor="@color/textColorPrimary"
                                 android:textSize="16sp" />
 
@@ -157,7 +157,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
-                                android:text="允许应用在后台自动启动和保持运行"
+                                android:text="@string/open_ui_ab55911538c6"
                                 android:textColor="@color/textColorSecondary"
                                 android:textSize="14sp" />
 
@@ -196,7 +196,7 @@
                 android:id="@+id/tv_version"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="版本：1.0.0"
+                android:text="@string/open_ui_380183d45a0b"
                 android:textColor="@color/textColorSecondary"
                 android:textSize="14sp" />
 

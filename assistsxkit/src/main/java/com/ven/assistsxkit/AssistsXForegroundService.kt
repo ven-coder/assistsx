@@ -30,7 +30,7 @@ class AssistsXForegroundService : Service() {
 
     private fun createNotification(): Notification {
         val channelId = "assists_x_channel"
-        val channelName = "AssistsX-Open服务"
+        val channelName = getString(R.string.open_dynamic_assistsxforegroundservice_0)
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
@@ -41,8 +41,8 @@ class AssistsXForegroundService : Service() {
         }
 
         return NotificationCompat.Builder(this, channelId)
-            .setContentTitle("服务运行中")
-            .setContentText("AssistsX保持运行中…")
+            .setContentTitle(getString(R.string.open_dynamic_assistsxforegroundservice_1))
+            .setContentText(getString(R.string.open_dynamic_assistsxforegroundservice_2))
             .setSmallIcon(R.mipmap.ic_launcher)
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .build()

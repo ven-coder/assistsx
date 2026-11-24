@@ -1,5 +1,90 @@
 <resources>
+    <string name="open_ui_0aa53272a236" formatted="false">Close log</string>
+    <string name="open_ui_0c3acd446f19" formatted="false">Run</string>
+    <string name="open_ui_0fffe0f379d0" formatted="false">Two-finger gesture (circle)</string>
+    <string name="open_ui_102c171a0eab" formatted="false">Set the maximum plugin cache size (MB)</string>
+    <string name="open_ui_11d024154013" formatted="false">Back</string>
+    <string name="open_ui_12a346fc1a5e" formatted="false">Update notifications</string>
+    <string name="open_ui_13143e502440" formatted="false">Lock screen</string>
+    <string name="open_ui_160d34008e9b" formatted="false">Request screen recording permission (automatic)</string>
+    <string name="open_ui_1661758a21fc" formatted="false">Take screenshot</string>
+    <string name="open_ui_1741e0155d22" formatted="false">Request screen recording</string>
+    <string name="open_ui_1db75cdddcbb" formatted="false">Clear cached plugin data</string>
+    <string name="open_ui_25ac6f32b099" formatted="false">Scroll down</string>
+    <string name="open_ui_26eabc9962ba" formatted="false">Gesture long press</string>
+    <string name="open_ui_2741adc1aca2" formatted="false">Automatic updates</string>
+    <string name="open_ui_291952a2abb2" formatted="false">Clear cache</string>
+    <string name="open_ui_29c129f6a51d" formatted="false">Add online plugin</string>
+    <string name="open_ui_2af363ce98d0" formatted="false">Capture screen</string>
+    <string name="open_ui_380183d45a0b" formatted="false">Version: 1.0.0</string>
+    <string name="open_ui_38108eaa1d32" formatted="false">Refresh</string>
+    <string name="open_ui_38a190ef94ef" formatted="false">Show notifications</string>
+    <string name="open_ui_44c33a7a9f5c" formatted="false">Manage plugins</string>
+    <string name="open_ui_514f0e57db47" formatted="false">Capture screen</string>
+    <string name="open_ui_5819f67117f4" formatted="false">Show power menu</string>
+    <string name="open_ui_5d2bbe9d88e8" formatted="false">Find the WeChat icon on the current screen</string>
+    <string name="open_ui_5d3068b8a69f" formatted="false">Edit text</string>
+    <string name="open_ui_5ead619e3eb9" formatted="false">Maximum cache size</string>
+    <string name="open_ui_5f8bfc4dcec6" formatted="false">One-finger gesture (irregular)</string>
     <string name="open_ui_60236642c817" formatted="false">Tap to enable the switch</string>
+    <string name="open_ui_61002ae62145" formatted="false">Allow plugins to update automatically</string>
+    <string name="open_ui_64676dfd7c05" formatted="false">Notification settings</string>
+    <string name="open_ui_65342933d733" formatted="false">Allow plugins to run in the background</string>
+    <string name="open_ui_65fdeb927bb9" formatted="false">Home</string>
+    <string name="open_ui_76a3db13aa9a" formatted="false">Scan LAN plugins</string>
+    <string name="open_ui_76fcd732751e" formatted="false">Plugins</string>
+    <string name="open_ui_7b15e5e8e7bd" formatted="false">Clear</string>
+    <string name="open_ui_7b3a48e27438" formatted="false">Scan again</string>
+    <string name="open_ui_7d2dca8341e1" formatted="false">Tap</string>
+    <string name="open_ui_7debf9cb0372" formatted="false">Settings</string>
+    <string name="open_ui_7ef4c2fe2397" formatted="false">Start detection</string>
+    <string name="open_ui_8142caa8e16f" formatted="false">One-finger gesture (circle)</string>
+    <string name="open_ui_8292f116030d" formatted="false">No plugins found\nCheck that the phone and plugin are on the same local network\nLocal IP:</string>
+    <string name="open_ui_83d4d90766a5" formatted="false">Add from device</string>
+    <string name="open_ui_84b2041c1a6e" formatted="false">Request screen recording permission (manual)</string>
+    <string name="open_ui_8a0c01f671e8" formatted="false">No plugins installed</string>
+    <string name="open_ui_8c276c1fea2d" formatted="false">Privacy policy</string>
+    <string name="open_ui_918a0a7cf184" formatted="false">General settings</string>
+    <string name="open_ui_9216c644a2d4" formatted="false">Auto-start permission</string>
     <string name="open_ui_932c56b191a3" formatted="false">Scroll down to find</string>
+    <string name="open_ui_9615563c6d3b" formatted="false">Install now</string>
+    <string name="open_ui_989d1affa089" formatted="false">Version</string>
+    <string name="open_ui_98e70475a2b5" formatted="false">Scanning: 0/254</string>
+    <string name="open_ui_998c9363771c" formatted="false">Scan</string>
+    <string name="open_ui_9b92267a18eb" formatted="false">Desktop site</string>
+    <string name="open_ui_9b9faf99a3a0" formatted="false">Scroll up</string>
+    <string name="open_ui_9c7812c6f2cd" formatted="false">Gesture tap</string>
+    <string name="open_ui_9dfff0d6de73" formatted="false">Keep-alive settings</string>
+    <string name="open_ui_9e48d338f85a" formatted="false">Capture all images on screen</string>
+    <string name="open_ui_9e9d6131237e" formatted="false">Enter plugin path</string>
+    <string name="open_ui_a129ecc1b99a" formatted="false">Storage settings</string>
+    <string name="open_ui_a17f70a8d3d6" formatted="false">Stop</string>
+    <string name="open_ui_a2e59f658c1b" formatted="false">Open all apps</string>
+    <string name="open_ui_ab55911538c6" formatted="false">Allow the app to start automatically and run in the background</string>
+    <string name="open_ui_abc5c37d80f4" formatted="false">Recent apps</string>
+    <string name="open_ui_af8d24e346b1" formatted="false">Stop scrolling</string>
+    <string name="open_ui_b5da354dea00" formatted="false">Enter plugin name</string>
+    <string name="open_ui_b7c44554049b" formatted="false">Exempt the app from battery optimization to keep it running</string>
+    <string name="open_ui_b923b26d335a" formatted="false">View log</string>
+    <string name="open_ui_bad907642ed0" formatted="false">Search plugins...</string>
+    <string name="open_ui_bcff1ddfa41e" formatted="false">Accessibility service setup example</string>
+    <string name="open_ui_bed172efc953" formatted="false">About</string>
+    <string name="open_ui_c1d9254e1411" formatted="false">Toggle split screen</string>
+    <string name="open_ui_c5404cc5f28b" formatted="false">Receive update notifications</string>
+    <string name="open_ui_ca95761a28c7" formatted="false">Version update</string>
     <string name="open_ui_cad1801d89a0" formatted="false">\u0020Installed services</string>
+    <string name="open_ui_cdc021345f3d" formatted="false">Plugin notifications</string>
+    <string name="open_ui_cf25ca357ddb" formatted="false">Battery optimization exemption</string>
+    <string name="open_ui_d28131660855" formatted="false">Select text</string>
+    <string name="open_ui_d2f8b60a77d4" formatted="false">Plugin details</string>
+    <string name="open_ui_d76c4702569a" formatted="false">Scan progress: 0%</string>
+    <string name="open_ui_d8478a3802d7" formatted="false">Background operation</string>
+    <string name="open_ui_d8cbf49fbc0e" formatted="false">Add plugin</string>
+    <string name="open_ui_ddf26ba57b9a" formatted="false">Simulate headset button</string>
+    <string name="open_ui_e1c92f77e7b4" formatted="false">Receive plugin notifications</string>
+    <string name="open_ui_e3c703cf4fc5" formatted="false">View privacy policy</string>
+    <string name="open_ui_eb88ff57c977" formatted="false">Installed</string>
+    <string name="open_ui_eea597e59acd" formatted="false">Scan local network</string>
+    <string name="open_ui_f7a4172cafc4" formatted="false">Long press</string>
+    <string name="open_ui_ff204754e3fa" formatted="false">Port</string>
 </resources>

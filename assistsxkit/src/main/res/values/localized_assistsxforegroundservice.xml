@@ -1,0 +1,5 @@
+<resources>
+    <string name="open_dynamic_assistsxforegroundservice_0">AssistsX-Open服务</string>
+    <string name="open_dynamic_assistsxforegroundservice_1">服务运行中</string>
+    <string name="open_dynamic_assistsxforegroundservice_2">AssistsX保持运行中…</string>
+</resources>

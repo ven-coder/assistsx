@@ -2,8 +2,8 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:id="@+id/nav_installed"
-        android:title="已安装" />
+        android:title="@string/open_ui_eb88ff57c977" />
     <item
         android:id="@+id/nav_settings"
-        android:title="设置" />
+        android:title="@string/open_ui_7debf9cb0372" />
 </menu> 

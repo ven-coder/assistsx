@@ -8,11 +8,11 @@
 <!--        app:showAsAction="always" />-->
     <item
         android:id="@+id/web_refresh"
-        android:title="刷新"
+        android:title="@string/open_ui_38108eaa1d32"
         app:showAsAction="always" />
     <item
         android:id="@+id/web_computer"
-        android:title="电脑版"
+        android:title="@string/open_ui_9b92267a18eb"
         app:showAsAction="always" />
 <!--    <item-->
 <!--        android:id="@+id/web_back"-->

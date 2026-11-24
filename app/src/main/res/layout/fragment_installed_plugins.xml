@@ -31,7 +31,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:background="@null"
-                android:queryHint="搜索插件..." />
+                android:queryHint="@string/open_ui_bad907642ed0" />
 
         </com.google.android.material.card.MaterialCardView>
 
@@ -59,7 +59,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="还没有安装任何插件"
+            android:text="@string/open_ui_8a0c01f671e8"
             android:textColor="#666666"
             android:textSize="16sp" />
 
@@ -68,7 +68,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="立即安装"
+            android:text="@string/open_ui_9615563c6d3b"
             style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
 
     </LinearLayout>
@@ -95,7 +95,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:contentDescription="添加插件"
+        android:contentDescription="@string/open_ui_d8cbf49fbc0e"
         app:srcCompat="@drawable/ic_baseline_add_24" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout> 

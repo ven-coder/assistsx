@@ -41,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-                android:text="开启服务" />
+                android:text="@string/open_ui_7467a2dd1d31" />
 
             <TextView
                 android:id="@+id/tv_version"
@@ -50,7 +50,7 @@
                 android:layout_gravity="bottom|center_horizontal"
                 android:layout_marginBottom="30dp"
                 android:textColor="#ffffff"
-                tools:text="版本：1.0.0" />
+                tools:text="@string/open_ui_380183d45a0b" />
 
         </FrameLayout>
     </LinearLayout>

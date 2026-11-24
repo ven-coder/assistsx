@@ -1,0 +1,8 @@
+<resources>
+    <string name="open_dynamic_scanactivity_0">Scan LAN plugins</string>
+    <string name="open_dynamic_scanactivity_1">Enter a port number</string>
+    <string name="open_dynamic_scanactivity_2">Enter a valid port number (1–65535)</string>
+    <string name="open_dynamic_scanactivity_3">Scanning LAN plugins...</string>
+    <string name="open_dynamic_scanactivity_4">Scan plugins</string>
+    <string name="open_dynamic_scanactivity_5">Plugin details</string>
+</resources>

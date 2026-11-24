@@ -1,0 +1,5 @@
+<resources>
+    <string name="open_dynamic_assistsxforegroundservice_0">AssistsX-Open service</string>
+    <string name="open_dynamic_assistsxforegroundservice_1">Service running</string>
+    <string name="open_dynamic_assistsxforegroundservice_2">AssistsX is running…</string>
+</resources>

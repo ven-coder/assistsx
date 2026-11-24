@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:hint="请输入插件名称"
+        android:hint="@string/open_ui_b5da354dea00"
         android:inputType="text"
         android:maxLines="1" />
 
@@ -19,7 +19,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:hint="请输入插件路径"
+        android:hint="@string/open_ui_9e9d6131237e"
         android:inputType="text"
         android:maxLines="1" />
 

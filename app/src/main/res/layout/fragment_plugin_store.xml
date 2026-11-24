@@ -18,7 +18,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="#23252A"
-            app:title="插件商店"
+            app:title="@string/open_ui_7461990f8267"
             app:titleTextColor="@color/colorPrimary" />
 
         <!-- 搜索框 -->
@@ -35,7 +35,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:background="@null"
-                android:queryHint="搜索插件商店..." />
+                android:queryHint="@string/open_ui_2f86a8bed6c0" />
 
         </com.google.android.material.card.MaterialCardView>
 
@@ -91,7 +91,7 @@
                 android:id="@+id/tvEmpty"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="暂无插件"
+                android:text="@string/open_ui_6f3f0739420e"
                 android:textColor="@android:color/darker_gray"
                 android:textSize="16sp" />
 

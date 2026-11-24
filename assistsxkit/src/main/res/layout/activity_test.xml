@@ -13,74 +13,74 @@
             <Button
                 android:id="@+id/btn_test"
                 android:layout_width="wrap_content"
-                android:text="测试按钮"
+                android:text="@string/open_ui_59663993c995"
                 android:layout_height="wrap_content"/>
 
             <EditText
                 android:id="@+id/et_input"
                 android:layout_width="match_parent"
-                android:text="测试输入框"
+                android:text="@string/open_ui_6d25757da89a"
                 android:layout_height="wrap_content"/>
 
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表1"
+                android:text="@string/open_ui_06a6b833734c"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表2"
+                android:text="@string/open_ui_10c90f4507d9"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表3"
+                android:text="@string/open_ui_00718dc993a7"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表4"
+                android:text="@string/open_ui_54cbb2653924"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表5"
+                android:text="@string/open_ui_ed79a560d0cd"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表6"
+                android:text="@string/open_ui_29d504ba7fb3"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表7"
+                android:text="@string/open_ui_2c4f3fb7c77f"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表8"
+                android:text="@string/open_ui_5f7d73c9c1a0"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表9"
+                android:text="@string/open_ui_e4564db1696e"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表0"
+                android:text="@string/open_ui_9160ef98cefd"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表11"
+                android:text="@string/open_ui_1a25d42b1b60"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表12"
+                android:text="@string/open_ui_ac33a78bde78"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表13"
+                android:text="@string/open_ui_4a4f019e5833"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表14"
+                android:text="@string/open_ui_3ec2d3cfd41a"
                 android:layout_height="100dp"/>
             <TextView
                 android:layout_width="match_parent"
-                android:text="测试列表15"
+                android:text="@string/open_ui_08717bb3af6b"
                 android:layout_height="100dp"/>
 
         </LinearLayout>

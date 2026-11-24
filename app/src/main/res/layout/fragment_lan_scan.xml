@@ -11,7 +11,7 @@
         android:layout_height="?attr/actionBarSize"
         android:background="?attr/colorPrimary"
         app:layout_constraintTop_toTopOf="parent"
-        app:title="局域网插件扫描"
+        app:title="@string/open_ui_76a3db13aa9a"
         app:titleTextColor="@android:color/white" />
 
     <!-- 进度条容器 -->
@@ -41,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="扫描进度: 0%"
+                android:text="@string/open_ui_d76c4702569a"
                 android:textColor="@android:color/darker_gray" />
 
         </LinearLayout>

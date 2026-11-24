@@ -117,7 +117,7 @@
                     android:minWidth="0dp"
                     android:paddingStart="8dp"
                     android:paddingEnd="8dp"
-                    android:text="版本更新"
+                    android:text="@string/open_ui_ca95761a28c7"
                     android:textColor="#FFD54F"
                     android:textSize="12sp"
                     android:visibility="gone"

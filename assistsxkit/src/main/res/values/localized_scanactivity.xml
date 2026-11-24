@@ -1,0 +1,8 @@
+<resources>
+    <string name="open_dynamic_scanactivity_0">扫描局域网插件</string>
+    <string name="open_dynamic_scanactivity_1">请输入端口号</string>
+    <string name="open_dynamic_scanactivity_2">请输入有效的端口号 (1-65535)</string>
+    <string name="open_dynamic_scanactivity_3">局域网插件扫描中...</string>
+    <string name="open_dynamic_scanactivity_4">扫描插件</string>
+    <string name="open_dynamic_scanactivity_5">插件详情</string>
+</resources>

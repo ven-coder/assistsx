@@ -19,112 +19,112 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="点击" />
+                android:text="@string/open_ui_7d2dca8341e1" />
 
             <Button
                 android:id="@+id/btn_gesture_click"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="手势点击" />
+                android:text="@string/open_ui_9c7812c6f2cd" />
 
             <Button
                 android:id="@+id/btn_long_click"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="长按" />
+                android:text="@string/open_ui_f7a4172cafc4" />
 
             <Button
                 android:id="@+id/btn_gesture_long_click"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="手势长按" />
+                android:text="@string/open_ui_26eabc9962ba" />
 
             <Button
                 android:id="@+id/btn_gesture_single_draw"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="单指手势（画圆）" />
+                android:text="@string/open_ui_8142caa8e16f" />
 
             <Button
                 android:id="@+id/btn_gesture_double_draw"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="双指手势（画圆）" />
+                android:text="@string/open_ui_0fffe0f379d0" />
 
             <Button
                 android:id="@+id/btn_gesture_three_draw"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="单指手势（不规则）" />
+                android:text="@string/open_ui_5f8bfc4dcec6" />
 
             <Button
                 android:id="@+id/btn_back"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="返回" />
+                android:text="@string/open_ui_11d024154013" />
 
             <Button
                 android:id="@+id/btn_home"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="桌面" />
+                android:text="@string/open_ui_65fdeb927bb9" />
 
             <Button
                 android:id="@+id/btn_notification"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="显示通知" />
+                android:text="@string/open_ui_38a190ef94ef" />
 
             <Button
                 android:id="@+id/btn_task"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="最近任务" />
+                android:text="@string/open_ui_abc5c37d80f4" />
 
             <Button
                 android:id="@+id/btn_select_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="选择文本" />
+                android:text="@string/open_ui_d28131660855" />
 
             <Button
                 android:id="@+id/btn_change_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="修改文本" />
+                android:text="@string/open_ui_5d3068b8a69f" />
 
             <Button
                 android:id="@+id/btn_list_scroll"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="向下滚动列表" />
+                android:text="@string/open_ui_25ac6f32b099" />
 
             <Button
                 android:id="@+id/btn_list_scroll_back"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="向上滚动列表" />
+                android:text="@string/open_ui_9b9faf99a3a0" />
 
             <Button
                 android:id="@+id/btn_power_dialog"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="显示电源选项对话框" />
+                android:text="@string/open_ui_5819f67117f4" />
 
             <Button
                 android:id="@+id/btn_toggle_split_screen"
@@ -132,21 +132,21 @@
                 android:layout_height="wrap_content"
                 android:visibility="gone"
                 android:backgroundTint="@color/colorAccent"
-                android:text="切换分屏模式" />
+                android:text="@string/open_ui_c1d9254e1411" />
 
             <Button
                 android:id="@+id/btn_lock_screen"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="锁定屏幕" />
+                android:text="@string/open_ui_13143e502440" />
 
             <Button
                 android:id="@+id/btn_take_screenshot"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="截取屏幕截图" />
+                android:text="@string/open_ui_1661758a21fc" />
 
             <Button
                 android:id="@+id/btn_1"
@@ -155,7 +155,7 @@
 
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="模拟耳机按钮操作" />
+                android:text="@string/open_ui_ddf26ba57b9a" />
 
             <Button
                 android:id="@+id/btn_2"
@@ -164,7 +164,7 @@
                 android:visibility="gone"
 
                 android:backgroundTint="@color/colorAccent"
-                android:text="打开所有应用列表" />
+                android:text="@string/open_ui_a2e59f658c1b" />
 
             <!--        <Button-->
 

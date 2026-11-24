@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="#23252A"
-        app:title="扫描局域网"
+        app:title="@string/open_ui_eea597e59acd"
         app:titleTextColor="@color/colorPrimary" />
 
     <!-- 端口输入区域 -->
@@ -38,7 +38,7 @@
                 android:id="@+id/etPort"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="端口号"
+                android:hint="@string/open_ui_ff204754e3fa"
                 android:inputType="number"
                 android:maxLength="5"
                 android:text="5173"
@@ -56,7 +56,7 @@
             android:insetRight="0dp"
             android:insetBottom="0dp"
             android:padding="0dp"
-            android:text="扫描"
+            android:text="@string/open_ui_998c9363771c"
             app:cornerRadius="50dp"
             app:iconTint="#3EDA83"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -89,7 +89,7 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="8dp"
-            android:text="正在扫描: 0/254"
+            android:text="@string/open_ui_98e70475a2b5"
             android:textColor="@android:color/darker_gray"
             android:textSize="12sp" />
 
@@ -110,7 +110,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:gravity="center"
-            android:text="未发现插件\n请检查手机与插件是否在相同局域网\n当前本地IP："
+            android:text="@string/open_ui_8292f116030d"
             android:textColor="#666666"
             android:textSize="16sp"
             android:visibility="gone" />

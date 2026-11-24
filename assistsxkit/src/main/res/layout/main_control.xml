@@ -15,49 +15,49 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="点击" />
+            android:text="@string/open_ui_7d2dca8341e1" />
         <Button
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="手势点击" />
+            android:text="@string/open_ui_9c7812c6f2cd" />
         <Button
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="手势点击" />
+            android:text="@string/open_ui_9c7812c6f2cd" />
         <Button
             android:id="@+id/btn_screen_capture"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="请求屏幕录制" />
+            android:text="@string/open_ui_1741e0155d22" />
         <Button
             android:id="@+id/btn_take_screenshot"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="截取屏幕" />
+            android:text="@string/open_ui_514f0e57db47" />
         <Button
             android:id="@+id/btn_disable_pull_notification"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="禁止下拉通知栏" />
+            android:text="@string/open_ui_e95233301034" />
 
         <Button
             android:id="@+id/btn_listener_notification"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="通知监听（包括Toast）"
+            android:text="@string/open_ui_628a81524470"
             android:textAllCaps="false" />
         <Button
             android:id="@+id/btn_collect_energy"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/colorAccent"
-            android:text="蚂蚁森林能量自动收集"
+            android:text="@string/open_ui_fbc5d9d476bf"
             android:textAllCaps="false" />
     </com.google.android.flexbox.FlexboxLayout>
 

@@ -18,7 +18,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="自动接听微信电话"
+                android:text="@string/open_ui_b65eedce9f9e"
                  />
 
             <Button
@@ -26,14 +26,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="自动打开微信朋友圈" />
+                android:text="@string/open_ui_b7256b6fb83d" />
 
             <Button
                 android:id="@+id/btn_publish_social"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="自动发表一条微信私密朋友圈"
+                android:text="@string/open_ui_6af442b44a6e"
                  />
 
             <Button
@@ -41,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="自动滚动微信通讯录"
+                android:text="@string/open_ui_e99290a0d66d"
                  />
 
             <Button
@@ -50,7 +50,7 @@
                 android:layout_height="wrap_content"
                 android:textAllCaps="false"
                 android:backgroundTint="@color/colorAccent"
-                android:text="手势点击微信主页底部Tab"
+                android:text="@string/open_ui_e271cf58e9f5"
                  />
 
             <Button
@@ -58,14 +58,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="手势滑动朋友圈列表"
+                android:text="@string/open_ui_fbe4eed4c49e"
                  />
 
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="自动抢红包"
+                android:text="@string/open_ui_a1a8e470928a"
 
                 android:visibility="gone" />
 
@@ -74,7 +74,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="蚂蚁森林能量自动收集"
+                android:text="@string/open_ui_fbc5d9d476bf"
                  />
 
 

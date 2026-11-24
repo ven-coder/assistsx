@@ -4,55 +4,55 @@
 
     <PreferenceCategory
         app:iconSpaceReserved="false"
-        app:title="通用设置">
+        app:title="@string/open_ui_918a0a7cf184">
 
         <SwitchPreferenceCompat
             app:iconSpaceReserved="false"
             app:key="auto_update"
-            app:summary="允许插件自动更新到最新版本"
-            app:title="自动更新" />
+            app:summary="@string/open_ui_61002ae62145"
+            app:title="@string/open_ui_2741adc1aca2" />
 
         <SwitchPreferenceCompat
             app:iconSpaceReserved="false"
             app:key="background_run"
-            app:summary="允许插件在后台运行"
-            app:title="后台运行" />
+            app:summary="@string/open_ui_65342933d733"
+            app:title="@string/open_ui_d8478a3802d7" />
 
     </PreferenceCategory>
 
     <PreferenceCategory
         app:iconSpaceReserved="false"
-        app:title="通知设置">
+        app:title="@string/open_ui_64676dfd7c05">
 
         <SwitchPreferenceCompat
             app:iconSpaceReserved="false"
             app:key="plugin_notification"
-            app:summary="接收插件相关通知"
-            app:title="插件通知" />
+            app:summary="@string/open_ui_e1c92f77e7b4"
+            app:title="@string/open_ui_cdc021345f3d" />
 
         <SwitchPreferenceCompat
             app:iconSpaceReserved="false"
             app:key="update_notification"
-            app:summary="接收更新提醒"
-            app:title="更新通知" />
+            app:summary="@string/open_ui_c5404cc5f28b"
+            app:title="@string/open_ui_12a346fc1a5e" />
 
     </PreferenceCategory>
 
     <PreferenceCategory
         app:iconSpaceReserved="false"
-        app:title="存储设置">
+        app:title="@string/open_ui_a129ecc1b99a">
 
         <Preference
             app:iconSpaceReserved="false"
             app:key="clear_cache"
-            app:summary="清除插件缓存数据"
-            app:title="清除缓存" />
+            app:summary="@string/open_ui_1db75cdddcbb"
+            app:title="@string/open_ui_291952a2abb2" />
 
         <SeekBarPreference
             app:iconSpaceReserved="false"
             app:key="max_cache"
-            app:title="最大缓存"
-            app:summary="设置插件最大缓存大小（MB）"
+            app:title="@string/open_ui_5ead619e3eb9"
+            app:summary="@string/open_ui_102c171a0eab"
             android:max="1024"
             app:min="64"
             app:defaultValue="256"
@@ -63,19 +63,19 @@
 
     <PreferenceCategory
         app:iconSpaceReserved="false"
-        app:title="关于">
+        app:title="@string/open_ui_bed172efc953">
 
         <Preference
             app:iconSpaceReserved="false"
             app:key="version"
             app:summary="1.0.0"
-            app:title="版本" />
+            app:title="@string/open_ui_989d1affa089" />
 
         <Preference
             app:iconSpaceReserved="false"
             app:key="privacy_policy"
-            app:summary="查看隐私政策"
-            app:title="隐私政策" />
+            app:summary="@string/open_ui_e3c703cf4fc5"
+            app:title="@string/open_ui_8c276c1fea2d" />
 
     </PreferenceCategory>
 

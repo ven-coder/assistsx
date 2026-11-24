@@ -44,14 +44,14 @@
                 android:id="@+id/btn_stop"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="停止"
+                android:text="@string/open_ui_a17f70a8d3d6"
                 android:textSize="12dp" />
 
             <Button
                 android:id="@+id/btn_clean"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="清除"
+                android:text="@string/open_ui_7b15e5e8e7bd"
                 android:textSize="12dp" />
 
             <TextView

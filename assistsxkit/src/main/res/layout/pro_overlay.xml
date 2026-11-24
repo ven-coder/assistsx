@@ -19,7 +19,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="通知监听（包括Toast）"
+                android:text="@string/open_ui_628a81524470"
                 android:textAllCaps="false" />
 
             <Button
@@ -27,7 +27,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="禁止下拉通知栏" />
+                android:text="@string/open_ui_e95233301034" />
 
             <Button
                 android:id="@+id/btn_screen_capture"
@@ -35,7 +35,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="请求屏幕录制权限（手动允许）" />
+                android:text="@string/open_ui_84b2041c1a6e" />
 
             <Button
                 android:id="@+id/btn_screen_capture_auto"
@@ -43,7 +43,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="请求屏幕录制权限（自动允许）" />
+                android:text="@string/open_ui_160d34008e9b" />
 
             <Button
                 android:id="@+id/btn_take_screenshot"
@@ -51,7 +51,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="截取当前屏幕" />
+                android:text="@string/open_ui_2af363ce98d0" />
 
             <Button
                 android:id="@+id/btn_take_screenshot_all_image"
@@ -59,7 +59,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/colorAccent"
-                android:text="截取当前屏幕所有图片" />
+                android:text="@string/open_ui_9e48d338f85a" />
 
 
         </com.google.android.flexbox.FlexboxLayout>

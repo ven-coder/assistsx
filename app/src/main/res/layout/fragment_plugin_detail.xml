@@ -13,7 +13,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="?attr/colorPrimary"
-            app:title="插件详情"
+            app:title="@string/open_ui_d2f8b60a77d4"
             app:titleTextColor="@android:color/white" />
 
     </com.google.android.material.appbar.AppBarLayout>
@@ -138,7 +138,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginEnd="8dp"
-                    android:text="运行"
+                    android:text="@string/open_ui_0c3acd446f19"
                     android:textColor="@android:color/white" />
 
                 <!-- 设置按钮 -->
@@ -147,7 +147,7 @@
                     style="@style/Widget.MaterialComponents.Button.OutlinedButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="设置" />
+                    android:text="@string/open_ui_7debf9cb0372" />
 
             </LinearLayout>
 
