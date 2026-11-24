@@ -10,7 +10,7 @@
         android:layout_height="wrap_content"
         android:orientation="vertical"
         android:clickable="true"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/guide_navigation_bar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
@@ -22,7 +22,7 @@
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="#ffffff"
+            android:background="@color/colorBackgroundFloating"
             android:gravity="center"
             android:orientation="vertical"
             android:padding="15dp">
@@ -40,8 +40,8 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="5dp"
                     android:layout_marginBottom="20dp"
-                    android:text="AssistsX-Open开启引导"
-                    android:textColor="#000000"
+                    android:text="@string/open_ui_f7a5e25a12e1"
+                    android:textColor="@color/textColorPrimary"
                     android:textSize="18sp"
                     android:textStyle="bold" />
 
@@ -54,29 +54,29 @@
                     <TextView
                         android:layout_width="30dp"
                         android:layout_height="30dp"
-                        android:background="#009688"
+                        android:background="@color/colorPrimary"
                         android:gravity="center"
                         android:text="1"
 
-                        android:textColor="#ffffff"
+                        android:textColor="@color/colorBackground"
                         android:textSize="16sp" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="5dp"
-                        android:text="下滑找到"
+                        android:text="@string/open_ui_932c56b191a3"
 
-                        android:textColor="#000000"
+                        android:textColor="@color/textColorPrimary"
                         android:textSize="16sp" />
 
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text=" 已安装的服务"
+                        android:text="@string/open_ui_cad1801d89a0"
                         android:textStyle="bold"
-                        android:textColor="#009688"
+                        android:textColor="@color/colorPrimary"
                         android:textSize="16sp" />
 
                 </LinearLayout>
@@ -90,11 +90,11 @@
                     <TextView
                         android:layout_width="30dp"
                         android:layout_height="30dp"
-                        android:background="#009688"
+                        android:background="@color/colorPrimary"
                         android:gravity="center"
 
                         android:text="2"
-                        android:textColor="#ffffff"
+                        android:textColor="@color/colorBackground"
                         android:textSize="16sp" />
 
                     <TextView
@@ -102,8 +102,8 @@
 
                         android:layout_height="wrap_content"
                         android:layout_marginStart="5dp"
-                        android:text="下滑找到"
-                        android:textColor="#000000"
+                        android:text="@string/open_ui_932c56b191a3"
+                        android:textColor="@color/textColorPrimary"
                         android:textSize="16sp" />
 
                     <TextView
@@ -111,7 +111,7 @@
 
                         android:layout_height="wrap_content"
                         android:text=" AssistsX-Open"
-                        android:textColor="#009688"
+                        android:textColor="@color/colorPrimary"
                         android:textStyle="bold"
                         android:textSize="16sp" />
 
@@ -126,11 +126,11 @@
                     <TextView
                         android:layout_width="30dp"
                         android:layout_height="30dp"
-                        android:background="#009688"
+                        android:background="@color/colorPrimary"
                         android:gravity="center"
 
                         android:text="3"
-                        android:textColor="#ffffff"
+                        android:textColor="@color/colorBackground"
                         android:textSize="16sp" />
 
                     <TextView
@@ -138,8 +138,8 @@
 
                         android:layout_height="wrap_content"
                         android:layout_marginStart="5dp"
-                        android:text="点击打开功能开关"
-                        android:textColor="#000000"
+                        android:text="@string/open_ui_60236642c817"
+                        android:textColor="@color/textColorPrimary"
                         android:textSize="16sp" />
 
 
@@ -150,7 +150,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="15dp"
-                    android:background="@drawable/bg_2"
+                    android:background="@drawable/setting_guide_item_background"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
 
@@ -158,7 +158,8 @@
                         android:layout_width="35dp"
                         android:layout_height="35dp"
                         android:layout_marginStart="10dp"
-                        android:src="@drawable/icon_1" />
+                        android:src="@drawable/icon_1"
+                        app:tint="@color/colorPrimary" />
 
                     <TextView
                         android:layout_width="0dp"
@@ -166,7 +167,7 @@
                         android:layout_weight="1"
                         android:padding="15dp"
                         android:text="AssistsX-Open"
-                        android:textColor="#000000"
+                        android:textColor="@color/textColorPrimary"
                         android:textSize="16sp" />
 
                     <FrameLayout
@@ -176,7 +177,8 @@
                         <ImageView
                             android:layout_width="60dp"
                             android:layout_height="40dp"
-                            android:src="@drawable/icon_2" />
+                            android:src="@drawable/icon_2"
+                            app:tint="@color/colorPrimary" />
 
 
                     </FrameLayout>
@@ -191,7 +193,8 @@
                 android:layout_gravity="bottom|end"
                 android:layout_marginEnd="10dp"
                 android:layout_marginBottom="10dp"
-                android:src="@drawable/icon_3" />
+                android:src="@drawable/icon_3"
+                app:tint="@color/colorPrimary" />
 
             <ImageView
                 android:id="@+id/iv_close"
@@ -199,10 +202,21 @@
                 android:layout_height="50dp"
                 android:layout_gravity="right"
                 android:padding="10dp"
-                android:src="@drawable/icon_4" />
+                android:src="@drawable/icon_4"
+                app:tint="@color/textColorPrimary" />
 
         </FrameLayout>
 
     </LinearLayout>
+
+    <!-- 手势导航栏透明时仍保持黑色背景 -->
+    <View
+        android:id="@+id/guide_navigation_bar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
