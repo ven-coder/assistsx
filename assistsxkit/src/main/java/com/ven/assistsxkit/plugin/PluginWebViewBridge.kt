@@ -52,7 +52,18 @@ object PluginWebViewBridge {
                 }
                 url
             }
-            FloatWindowBridge.webViewProvider = { context -> XWebview(context) }
+            FloatWindowBridge.webViewProvider = { context ->
+                object : XWebview(context) {
+                    override fun onAttachedToWindow() {
+                        super.onAttachedToWindow()
+                        PluginRuntimeManager.floatingWebViewAttached(this)
+                    }
+                    override fun destroy() {
+                        PluginRuntimeManager.floatingWebViewDetached(this)
+                        super.destroy()
+                    }
+                }
+            }
             // 跨 WebView 事件总线作用域：按当前运行插件隔离，切换插件时清空旧客户端
             AssistsxWebEventBus.scopeProvider = {
                 PluginWebServerManager.getRunningPlugin()?.let { plugin ->

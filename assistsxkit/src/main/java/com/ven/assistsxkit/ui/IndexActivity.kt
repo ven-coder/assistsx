@@ -113,6 +113,7 @@ open class IndexActivity : AppCompatActivity() {
         }, binding.container.id)
         pluginSessionId?.let { sessionId ->
             PluginRuntimeManager.bindStopAction(sessionId) { closePluginAndFinish() }
+            PluginRuntimeManager.attachActivity(this)
             PluginRuntimeManager.markRunning(sessionId)
         }
 
@@ -153,6 +154,8 @@ open class IndexActivity : AppCompatActivity() {
                     fragment.binding.webView.apply {
                         if (canGoBack()) {
                             goBack()
+                        } else {
+                            closePluginAndFinish()
                         }
                     }
                 }
@@ -194,10 +197,11 @@ open class IndexActivity : AppCompatActivity() {
         PluginChromeController.unbind(this)
         pluginSessionId?.let { sessionId ->
             if (PluginRuntimeManager.isCurrent(sessionId)) {
-                AssistsxWebEventBus.clearScope()
-                AssistsWindowManager.removeAllWindow()
-                PluginWebServerManager.stopServer()
-                PluginRuntimeManager.clear(sessionId)
+                val detached = PluginRuntimeManager.detachActivity(this, sessionId)
+                if (detached && !PluginRuntimeManager.hasFloatingWebViews()) {
+                    AssistsxWebEventBus.clearScope()
+                    PluginWebServerManager.stopServer()
+                }
             }
         }
         super.onDestroy()
@@ -253,11 +257,14 @@ open class IndexActivity : AppCompatActivity() {
     internal fun closePluginAndFinish() {
         val sessionId = pluginSessionId ?: return
         if (!PluginRuntimeManager.isCurrent(sessionId)) return
+        if (isTaskRoot) {
+            packageManager.getLaunchIntentForPackage(packageName)?.let {
+                it.action = null
+                startActivity(it)
+            }
+        }
         finish()
-        AssistsxWebEventBus.clearScope()
-        AssistsWindowManager.removeAllWindow()
-        PluginWebServerManager.stopServer()
-        PluginRuntimeManager.clear(sessionId)
+        PluginRuntimeManager.stopActivitySession(sessionId)
     }
 
 }

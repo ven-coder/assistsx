@@ -13,7 +13,7 @@ import com.ven.assistsxkit.web.event.AssistsxWebEventBus
  * 同时承担跨 WebView 事件总线的挂载点：插件主页 / 浮窗 / 旧 overlay 三类宿主都使用本类，
  * 因此在这里注入 `assistsxEvent` 即可覆盖全部插件页面。
  */
-class XWebview @JvmOverloads constructor(
+open class XWebview @JvmOverloads constructor(
     context: Context, attrs: AttributeSet? = null
 ) : ASWebView(context, attrs) {
 

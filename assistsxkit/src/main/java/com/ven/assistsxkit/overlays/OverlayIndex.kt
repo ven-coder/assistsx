@@ -121,6 +121,7 @@ object OverlayIndex : AssistsServiceListener {
         if (!AssistsWindowManager.contains(assistWindowWrapper?.getView())) {
             AssistsWindowManager.add(assistWindowWrapper)
         }
+        PluginRuntimeManager.floatingWebViewAttached(this)
         if (plugin.isRemote()) {
             viewBinding?.web?.loadUrl(plugin.url())
             PluginRuntimeManager.markRunning(id)
@@ -152,6 +153,7 @@ object OverlayIndex : AssistsServiceListener {
 
     fun clear() {
         val sessionId = pluginSessionId
+        PluginRuntimeManager.floatingWebViewDetached(this)
         if (sessionId != null && PluginRuntimeManager.current()?.id != sessionId) return
         errorPageHandler?.let { PluginErrorPageInteractor.unbind(it) }
         errorPageHandler = null
@@ -168,7 +170,7 @@ object OverlayIndex : AssistsServiceListener {
         AssistsCore.clearKeepScreenOn()
         plugin = null
         pluginSessionId = null
-        sessionId?.let { PluginRuntimeManager.clear(it) }
+        sessionId?.let { PluginRuntimeManager.stopActivitySession(it) }
     }
 
 

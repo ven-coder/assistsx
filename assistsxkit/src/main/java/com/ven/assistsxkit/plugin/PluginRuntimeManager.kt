@@ -5,6 +5,13 @@ import com.ven.assistsxkit.model.isRemote
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Deferred
 import java.util.UUID
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.os.Build
+import androidx.core.app.NotificationCompat
+import com.blankj.utilcode.util.Utils
+import com.ven.assistsxkit.R
 
 /** Owns the single active plugin session across Activity, overlay, and MCP launchers. */
 object PluginRuntimeManager {
@@ -39,6 +46,9 @@ object PluginRuntimeManager {
 
     @Volatile
     private var activeSession: Session? = null
+    private var activityPresent = false
+    private val floatingWebViews = mutableSetOf<Any>()
+    private var activityOwner: Any? = null
     private var stopAction: (() -> Unit)? = null
     private val pluginListReadiness = mutableMapOf<String, CompletableDeferred<Boolean>>()
 
@@ -65,6 +75,76 @@ object PluginRuntimeManager {
     fun current(): Session? = activeSession
 
     @Synchronized
+    fun attachActivity(owner: Any) {
+        activityOwner = owner
+        activityPresent = true
+        updateNotification()
+    }
+
+    @Synchronized
+    fun detachActivity(owner: Any, sessionId: String): Boolean {
+        if (activityOwner !== owner || !isCurrent(sessionId)) return false
+        activityOwner = null
+        activityPresent = false
+        stopAction = {
+            stopActivitySession(sessionId)
+        }
+        updateNotification()
+        return true
+    }
+
+    /** 停止插件及其所有浮窗；调用方须在主线程执行。 */
+    @Synchronized
+    fun stopActivitySession(sessionId: String) {
+        if (!isCurrent(sessionId)) return
+        val views = floatingWebViews.filterIsInstance<android.webkit.WebView>()
+        if (com.ven.assistsxkit.overlays.OverlayWeb.isActive()) {
+            com.ven.assistsxkit.overlays.OverlayWeb.clear()
+        }
+        com.ven.assists.window.AssistsWindowManager.removeAllWindow()
+        views.forEach { it.destroy() }
+        com.ven.assistsxkit.web.event.AssistsxWebEventBus.clearScope()
+        com.ven.assistsxkit.server.PluginWebServerManager.stopServer()
+        clear(sessionId)
+    }
+
+    @Synchronized
+    fun floatingWebViewAttached(owner: Any) {
+        if (activeSession != null) floatingWebViews.add(owner)
+        updateNotification()
+    }
+
+    @Synchronized
+    fun floatingWebViewDetached(owner: Any) {
+        floatingWebViews.remove(owner)
+        updateNotification()
+    }
+
+    @Synchronized
+    fun hasFloatingWebViews(): Boolean = floatingWebViews.isNotEmpty()
+
+    private fun updateNotification() {
+        val context = Utils.getApp()
+        val manager = context.getSystemService(NotificationManager::class.java)
+        val session = activeSession
+        if (session == null) { manager.cancel(48721); return }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            manager.createNotificationChannel(NotificationChannel("plugin_runtime", context.getString(R.string.plugin_notification_channel), NotificationManager.IMPORTANCE_LOW))
+        }
+        val launch = context.packageManager.getLaunchIntentForPackage(context.packageName)
+        val notification = NotificationCompat.Builder(context, "plugin_runtime")
+            .setSmallIcon(R.mipmap.ic_launcher)
+            .setContentTitle(session.plugin.name)
+            .setContentText(context.getString(if (activityPresent || floatingWebViews.isNotEmpty()) R.string.plugin_notification_running else R.string.plugin_notification_waiting))
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+        if (launch != null) {
+            notification.setContentIntent(PendingIntent.getActivity(context, 48721, launch, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
+        }
+        try { manager.notify(48721, notification.build()) } catch (_: SecurityException) { }
+    }
+
+    @Synchronized
     fun isCurrent(sessionId: String): Boolean = activeSession?.id == sessionId
 
     @Synchronized
@@ -87,6 +167,7 @@ object PluginRuntimeManager {
         val current = activeSession ?: return
         if (current.id == sessionId && current.status != Status.RUNNING) {
             activeSession = current.copy(status = Status.RUNNING)
+            updateNotification()
             runCatching { onPluginRunning?.invoke(current.plugin) }
         }
     }
@@ -96,6 +177,10 @@ object PluginRuntimeManager {
     fun clear(sessionId: String): Boolean {
         if (activeSession?.id != sessionId) return false
         activeSession = null
+        activityPresent = false
+        floatingWebViews.clear()
+        activityOwner = null
+        updateNotification()
         stopAction = null
         pluginListReadiness.remove(sessionId)?.complete(false)
         return true

@@ -13,6 +13,7 @@ import com.ven.assists.window.AssistsWindowWrapper
 import com.ven.assistsxkit.databinding.WebOverlayBinding
 import com.ven.assistsxkit.model.Plugin
 import com.ven.assistsxkit.model.url
+import com.ven.assistsxkit.plugin.PluginRuntimeManager
 import com.ven.assistsxkit.plugin.PluginErrorPageInteractor
 import com.ven.assistsxkit.server.PluginWebServerManager
 import com.ven.assistsxkit.web.event.AssistsxWebEventBus
@@ -84,11 +85,14 @@ object OverlayWeb : AssistsServiceListener {
         }
 
 
+    fun isActive(): Boolean = plugin != null
+
     fun show(plugin: Plugin) {
         if (!AssistsService.listeners.contains(this)) {
             AssistsService.listeners.add(this)
         }
         this.plugin = plugin
+
         // 注册错误页交互：错误页 JS 触发「重试/关闭」时由本浮窗处理
         errorPageHandler = object : PluginErrorPageInteractor.Handler {
             override fun onErrorRetry(url: String?) {
@@ -105,6 +109,7 @@ object OverlayWeb : AssistsServiceListener {
         if (!AssistsWindowManager.contains(assistWindowWrapper?.getView())) {
             AssistsWindowManager.add(assistWindowWrapper)
         }
+        PluginRuntimeManager.floatingWebViewAttached(this)
         viewBinding?.web?.loadUrl(this.plugin?.url() ?: "")
     }
 
@@ -117,6 +122,8 @@ object OverlayWeb : AssistsServiceListener {
     }
 
     fun clear() {
+        plugin = null
+        PluginRuntimeManager.floatingWebViewDetached(this)
         errorPageHandler?.let { PluginErrorPageInteractor.unbind(it) }
         errorPageHandler = null
         viewBinding?.web?.let { AssistsxWebEventBus.detach(it) }

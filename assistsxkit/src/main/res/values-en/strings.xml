@@ -1,6 +1,9 @@
 <resources>
     <string name="assists_description">AssistsX-Open automation</string>
     <string name="plugin_close_confirm_message">Close the plugin?</string>
+    <string name="plugin_notification_channel">Plugin status</string>
+    <string name="plugin_notification_running">Plugin running</string>
+    <string name="plugin_notification_waiting">Waiting to restore</string>
     <string name="plugin_overwrite_confirm_title">Replace plugin</string>
     <string name="plugin_overwrite_confirm_message">A plugin with the same package name is already installed. Replace it?</string>
     <string name="plugin_overwrite_installed_section">Installed plugin</string>

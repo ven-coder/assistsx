@@ -38,6 +38,8 @@ object PluginWebServerManager {
      */
     @Synchronized
     fun startServer(plugin: Plugin, port: Int = plugin.port): Int {
+        // 恢复页面时复用仍被插件浮窗使用的本地服务。
+        if (server != null && this.plugin?.path == plugin.path && currentPort == port) return currentPort
         // 若已有服务在运行，先停止
         stopServer()
         currentPort = port
