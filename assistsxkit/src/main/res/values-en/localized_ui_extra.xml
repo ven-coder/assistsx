@@ -18,6 +18,10 @@
     <string name="open_ui_6af442b44a6e">Post a private WeChat Moment automatically</string>
     <string name="open_ui_6d25757da89a">Test input</string>
     <string name="open_ui_7467a2dd1d31">Start service</string>
+    <string name="open_ui_4b1c9e2f7a3d">Accessibility service is off. Enable it to use automation features.</string>
+    <string name="open_ui_7c2e5a9b1f64">Accessibility service is enabled but not connected. It may have been stopped by the system; please re-enable it.</string>
+    <string name="open_ui_9d3f6b2a8c51">Unable to read accessibility service status. Please try again later.</string>
+    <string name="open_ui_2e8a4c7d9b13">Re-enable service</string>
     <string name="open_ui_84476c817484">Locate</string>
     <string name="open_ui_9160ef98cefd">Test list 0</string>
     <string name="open_ui_a1a8e470928a">Automatically claim red packets</string>

@@ -35,13 +35,33 @@
             android:orientation="vertical"
             app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_enable"
-                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-                android:text="@string/open_ui_7467a2dd1d31" />
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_enable"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/open_ui_7467a2dd1d31" />
+
+                <TextView
+                    android:id="@+id/tv_a11y_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center"
+                    android:paddingHorizontal="32dp"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="14sp"
+                    android:visibility="gone"
+                    tools:text="@string/open_ui_4b1c9e2f7a3d" />
+
+            </LinearLayout>
 
             <TextView
                 android:id="@+id/tv_version"

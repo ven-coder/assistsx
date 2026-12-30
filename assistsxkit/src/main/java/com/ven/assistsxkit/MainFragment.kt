@@ -76,6 +76,7 @@ open class MainFragment : Fragment() {
 
     override fun onResume() {
         super.onResume()
+        refreshA11yState()
     }
 
     override fun onPause() {
@@ -84,6 +85,39 @@ open class MainFragment : Fragment() {
 
     override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
         return viewBind.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        refreshA11yState()
+    }
+
+    /** 根据无障碍服务实际连接状态刷新主界面提示与按钮文案 */
+    fun refreshA11yState() {
+        if (!isAdded || view == null) return
+        val state = runCatching { AssistsCore.getA11yState(requireContext()) }
+            .getOrDefault(AssistsCore.A11yState.Unknown)
+        when (state) {
+            AssistsCore.A11yState.Disabled -> {
+                viewBind.tvA11yStatus.isVisible = true
+                viewBind.tvA11yStatus.setText(R.string.open_ui_4b1c9e2f7a3d)
+                viewBind.btnEnable.setText(R.string.open_ui_7467a2dd1d31)
+            }
+            AssistsCore.A11yState.EnabledNotConnected -> {
+                viewBind.tvA11yStatus.isVisible = true
+                viewBind.tvA11yStatus.setText(R.string.open_ui_7c2e5a9b1f64)
+                viewBind.btnEnable.setText(R.string.open_ui_2e8a4c7d9b13)
+            }
+            AssistsCore.A11yState.Unknown -> {
+                viewBind.tvA11yStatus.isVisible = true
+                viewBind.tvA11yStatus.setText(R.string.open_ui_9d3f6b2a8c51)
+                viewBind.btnEnable.setText(R.string.open_ui_7467a2dd1d31)
+            }
+            AssistsCore.A11yState.Connected -> {
+                viewBind.tvA11yStatus.isVisible = false
+                viewBind.btnEnable.setText(R.string.open_ui_7467a2dd1d31)
+            }
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

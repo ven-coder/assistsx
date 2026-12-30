@@ -18,6 +18,10 @@
     <string name="open_ui_6af442b44a6e">自动发表一条微信私密朋友圈</string>
     <string name="open_ui_6d25757da89a">测试输入框</string>
     <string name="open_ui_7467a2dd1d31">开启服务</string>
+    <string name="open_ui_4b1c9e2f7a3d">无障碍服务未开启，开启后可使用自动化能力</string>
+    <string name="open_ui_7c2e5a9b1f64">无障碍服务已开启但未连接，可能已被系统停止，请重新开启</string>
+    <string name="open_ui_9d3f6b2a8c51">暂时无法读取无障碍服务状态，请稍后重试</string>
+    <string name="open_ui_2e8a4c7d9b13">重新开启服务</string>
     <string name="open_ui_84476c817484">定位</string>
     <string name="open_ui_9160ef98cefd">测试列表0</string>
     <string name="open_ui_a1a8e470928a">自动抢红包</string>

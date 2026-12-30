@@ -92,9 +92,13 @@ class MainActivity : AppCompatActivity(), AssistsServiceListener {
         isActivityResumed = false
     }
 
+    private fun isA11yConnected(): Boolean {
+        return AssistsCore.getA11yState(this) == AssistsCore.A11yState.Connected
+    }
+
     private fun checkServiceEnable() {
         if (!isActivityResumed) return
-        if (AssistsCore.isA11yEnabled()) {
+        if (isA11yConnected()) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 startForegroundService(foregroundServiceIntent)
             }
@@ -109,9 +113,12 @@ class MainActivity : AppCompatActivity(), AssistsServiceListener {
             FragmentUtils.findFragment(supportFragmentManager, PluginPlatformFragment::class.java)?.let {
                 FragmentUtils.remove(it)
             }
-            if (FragmentUtils.findFragment(supportFragmentManager, MainFragment::class.java) == null) {
+            val existingMain = FragmentUtils.findFragment(supportFragmentManager, MainFragment::class.java)
+            if (existingMain == null) {
                 FragmentUtils.add(supportFragmentManager, MainFragment(), R.id.fl_container)
                 LogUtils.d("add MainFragment")
+            } else {
+                (existingMain as? MainFragment)?.refreshA11yState()
             }
         }
     }
@@ -120,7 +127,7 @@ class MainActivity : AppCompatActivity(), AssistsServiceListener {
     private fun handlePluginListNavigationIntent() {
         val launchIntent = intent ?: return
         if (launchIntent.getStringExtra(PluginRuntimeManager.EXTRA_PLUGIN_SESSION_ID) == null) return
-        if (!AssistsCore.isA11yEnabled()) return
+        if (!isA11yConnected()) return
 
         val sessionId = launchIntent.getStringExtra(PluginRuntimeManager.EXTRA_PLUGIN_SESSION_ID)
         supportFragmentManager.executePendingTransactions()
